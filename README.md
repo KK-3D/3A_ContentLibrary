@@ -34,7 +34,7 @@ Table of Contents
 
 The interface is structured for maximum efficiency, dividing your workspace into a directory tree on the left, a top control/toolbar section, and a large interactive asset grid in the center.
 
-<img width="1834" height="1029" alt="Captura de ecrã 2026-11-08 173839" src="https://github.com/user-attachments/assets/2a944685-fb75-43e4-a081-7aa52c74ae08" />
+<img width="1767" height="1078" alt="Captura de ecrã 2026-11-26 214443" src="https://github.com/user-attachments/assets/e16066aa-928c-4ab6-917a-c3b673903172" />
 
 Key UI Sections:
 
