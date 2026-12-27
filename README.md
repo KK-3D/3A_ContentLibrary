@@ -1,3 +1,4 @@
+
 # 3A_Content Library
 
 **User Manual for LightWave Layout**
@@ -210,7 +211,7 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 
 ### Sort
 
-
+<img width="1481" height="864" alt="6  Filter Sort" src="https://github.com/user-attachments/assets/5012a49b-918f-4608-99b0-59b7748f670f" />
 
 
 | Option | Sorting Rule |
