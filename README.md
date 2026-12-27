@@ -221,6 +221,9 @@ Favorite status is saved in the library. Removing the star from an asset while *
 
 ### Thumbnail Sizes
 
+<img width="1481" height="864" alt="7  Thumbnails and Asset Selection" src="https://github.com/user-attachments/assets/85a08384-e208-4c7c-bcf7-65e6f40c541f" />
+
+
 | Option | Thumbnail Area |
 | --- | --- |
 | **Small** | 135 × 135 pixels |
