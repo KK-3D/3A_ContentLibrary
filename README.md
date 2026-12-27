@@ -1,4 +1,4 @@
-
+<img width="1481" height="864" alt="5  Search" src="https://github.com/user-attachments/assets/c3b791e6-386a-47b7-9442-723517ea4aa8" />
 # 3A_Content Library
 
 **User Manual for LightWave Layout**
@@ -162,6 +162,9 @@ The content type filter still applies. When **Favorites** is enabled, the grid i
 
 ### Selecting Multiple Folders
 
+<img width="1481" height="864" alt="4  Multi Folder" src="https://github.com/user-attachments/assets/44de41ec-f32a-41fb-b06a-9a848b2472a2" />
+
+
 | Action on Folder Names | Result |
 | --- | --- |
 | Click | Selects one folder. |
@@ -170,7 +173,10 @@ The content type filter still applies. When **Favorites** is enabled, the grid i
 
 Do not confuse **Ctrl + click on a name**, which changes the selection, with **Ctrl + click on an arrow**, which expands or collapses a branch.
 
+<img width="1481" height="864" alt="4  Folder Hierarchy" src="https://github.com/user-attachments/assets/f9e1164d-a8ff-402c-a20d-cefb9bb5e506" />
+
 Multiple folder selection allows you to browse content from several folders and move folders together. Folder naming and deletion commands operate on the active folder; they do not recursively delete every selected folder.
+
 
 ### Scrolling and Sidebar Width
 
@@ -181,6 +187,8 @@ To make the hierarchy wider, drag the divider on its right. The divider resizes 
 ## 5. Search
 
 The **Search** field finds folders and assets throughout the library root, including items inside collapsed folders.
+
+<img width="1481" height="864" alt="5  Search" src="https://github.com/user-attachments/assets/db9f2fd7-cee9-4810-92f2-9872ff6aa041" />
 
 1. Enter a full name, prefix, suffix, or another part of a name.
 2. The plugin searches without distinguishing between uppercase and lowercase letters.
