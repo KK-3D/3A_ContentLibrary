@@ -1,4 +1,3 @@
-<img width="1481" height="864" alt="5  Search" src="https://github.com/user-attachments/assets/c3b791e6-386a-47b7-9442-723517ea4aa8" />
 # 3A_Content Library
 
 **User Manual for LightWave Layout**
