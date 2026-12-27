@@ -68,8 +68,8 @@ If no previously saved library location is available, the plugin attempts to use
 | **Browse...** | Selects a different library root. |
 | **Refresh** | Updates the folder hierarchy and displayed content. |
 | **Show all / Objects / Materials / Scenes** | Chooses which content types to display. |
-| **Scene LWO** | Displays the destination for `.lwo` files extracted when objects are dragged into the scene. |
-| **Choose...** | Selects that `.lwo` destination. |
+| **Scene LWO** | Displays the project root for extracted object, material, and scene files. |
+| **Choose...** | Selects the project root; the required content subfolders are created automatically. |
 | **Save Object** | Saves the objects selected in Layout as library assets. |
 | **Save Material** | Saves the surface selected in the Surface Editor. |
 | **Save Scene** | Saves a copy of the scene as an asset. |
@@ -97,19 +97,30 @@ The window can be resized. Drag the divider to the right of the folder hierarchy
 
 Use **Browse...** to select the folder. The path field displays the location and is not a free-text editor. The **X** button inside the field resets the library location to the default folder in Documents. It does not delete files from the previous library.
 
-### Scene LWO: Object Files Used by the Scene
+### Scene LWO: Project Content Destination
 
-This path is independent of **Library**. It determines where the `.lwo` files required by objects dragged into the viewport are extracted.
+Although the interface label is **Scene LWO**, this field sets the project root for native **object, material, and scene files** extracted from library assets. It is independent of **Library**.
 
-For example, your library might be stored in `D:\Library`, while objects used in a project are extracted to `D:\Projects\Interior\Objects`.
+For example, with `E:\CONTENT\Backup` selected, the plugin creates or reuses:
+
+| Content | Destination |
+| --- | --- |
+| Objects | `E:\CONTENT\Backup\Objects` |
+| Scenes | `E:\CONTENT\Backup\Scene` |
+| Materials | `E:\CONTENT\Backup\Materials` |
 
 1. Click **Choose...**.
-2. Select an existing project folder.
-3. Drag objects from the library into the scene.
+2. Select an existing project root, rather than its `Objects` subfolder.
+3. The plugin creates the `Objects`, `Scene`, and `Materials` subfolders if needed. Existing folders and their files are preserved.
+4. Add content through drag and drop, double-click, object replacement, or scene opening/importing. Each extracted native file uses its corresponding destination.
 
-The **X** button restores **Alongside the library asset** behavior: object files are extracted next to their library assets. Changing this setting affects subsequent operations; it does not relocate objects already loaded into a scene.
+Changing this path changes the destination for subsequent operations, including assets that have already been used in another project. Previously extracted files are left in place so existing scenes do not lose their references. Files already in use are not automatically moved or relinked.
 
-This field does not set the destination for **Save Object**, **Save Material**, or **Save Scene**. Those commands save to the active folder in the library hierarchy.
+The **X** button restores **Alongside the library asset** behavior: native files are extracted next to their library assets when no project root is selected.
+
+This field does not set the destination for **Save Object**, **Save Material**, or **Save Scene**. Those commands save library assets to the active folder under the upper **Library** path. Changing **Library** selects a different asset library without changing the project destination.
+
+Scene and material extraction does not automatically collect external dependencies. Referenced objects, textures, and renderer resources must still be available. The recorded Content Directory used by **Open Scene** remains separate from the extraction destination.
 
 ### File Formats
 
@@ -220,9 +231,6 @@ Favorite status is saved in the library. Removing the star from an asset while *
 ## 7. Thumbnails and Asset Selection
 
 ### Thumbnail Sizes
-
-<img width="1481" height="864" alt="7  Thumbnails and Asset Selection" src="https://github.com/user-attachments/assets/85a08384-e208-4c7c-bcf7-65e6f40c541f" />
-
 
 | Option | Thumbnail Area |
 | --- | --- |
@@ -346,7 +354,7 @@ These controls use horizontal mouse movement, not combinations with the keyboard
 
 Double-clicking an object asset with the left mouse button adds it relative to the world origin **(0, 0, 0)**. The geometry may still be offset from the origin, depending on how the object was built.
 
-The **Scene LWO** path is intended for the drag-and-drop workflow. In the double-click workflow, the initial object extraction takes place next to the library asset.
+Double-click placement uses the same project destination as drag and drop: the object file is extracted into `Objects` under **Scene LWO**, or next to the library asset if no project root is selected.
 
 ## 10. Replacing Objects
 
@@ -561,7 +569,7 @@ The thumbnail cache does not eliminate the time LightWave needs to load geometry
 2. Select the objects in Layout and use **Save Object**.
 3. Assign a thumbnail to each asset.
 4. Mark frequently used items as favorites.
-5. Select a project folder in **Scene LWO** before placing objects by drag and drop.
+5. Select the project root in **Scene LWO** before placing objects. The plugin creates or reuses its `Objects` subfolder.
 
 ### Trying Different Finishes
 
@@ -609,7 +617,7 @@ To back up the library, copy the folder specified in **Library**, including hidd
 
 When moving a project, also preserve:
 
-- The `.lwo` files actually used by the scene, including files extracted to **Scene LWO**.
+- The native files extracted beneath **Scene LWO**, including its `Objects`, `Scene`, and `Materials` subfolders.
 - Native scene files and their Content Directories.
 - Images, textures, and other external resources.
 - Plugins and nodes required by the materials and objects.
