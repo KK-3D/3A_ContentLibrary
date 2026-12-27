@@ -2,6 +2,9 @@
 
 **User Manual for LightWave Layout**
 
+<img width="1022" height="616" alt="Captura de ecrã 2026-12-26 1828002" src="https://github.com/user-attachments/assets/d1c60a02-8976-44ce-ae3d-bd271ed2e672" />
+
+
 **3A_Content Library** lets you save, organize, and reuse objects, materials, and scenes through a local asset library. Its interface combines a folder hierarchy, name-based search, thumbnails, favorites, and tools for placing content directly in the viewport.
 
 Command names in this manual match the English labels displayed in the plugin interface.
@@ -193,6 +196,9 @@ The first search in a large library may need to wait for the name index to finis
 
 ### Content Type
 
+<img width="1481" height="864" alt="6  Filters, Sorting" src="https://github.com/user-attachments/assets/1a7bcd3f-33da-4f4e-af3d-c9fdd1680641" />
+
+
 | Option | Displayed Content |
 | --- | --- |
 | **Show all** | Objects, materials, and scenes. |
@@ -203,6 +209,9 @@ The first search in a large library may need to wait for the name index to finis
 The filter affects both the asset grid and the folder hierarchy. Recognized top-level categories such as **Objects**, **Materials**, and **Scenes** help organize the library by type. Folders with other names are considered according to the content found inside them.
 
 ### Sort
+
+
+
 
 | Option | Sorting Rule |
 | --- | --- |
@@ -219,6 +228,8 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 
 ### Favorites
 
+<img width="1481" height="864" alt="6  Filter Favorites " src="https://github.com/user-attachments/assets/dd1a005b-4afd-447d-a6b9-1a6902c110d5" />
+
 Click the star in the upper-right corner of a thumbnail to toggle its favorite status:
 
 - **Gray:** the asset is not marked as a favorite.
@@ -231,6 +242,9 @@ Favorite status is saved in the library. Removing the star from an asset while *
 ## 7. Thumbnails and Asset Selection
 
 ### Thumbnail Sizes
+
+<img width="1481" height="864" alt="7  Thumbnails and Asset Selection" src="https://github.com/user-attachments/assets/11fcb53d-3ce0-4b97-b54d-eec51629607d" />
+
 
 | Option | Thumbnail Area |
 | --- | --- |
@@ -263,6 +277,8 @@ Without an assigned image, the plugin may display a simple geometric object prev
 ## 8. Saving Content to the Library
 
 ### Save Object
+
+
 
 1. Select the destination folder in the hierarchy.
 2. Select one or more objects in Layout.
