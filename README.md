@@ -161,6 +161,7 @@ The content type filter still applies. When **Favorites** is enabled, the grid i
 ### Selecting Multiple Folders
 
 <img width="1481" height="864" alt="4  Multi Folder" src="https://github.com/user-attachments/assets/44de41ec-f32a-41fb-b06a-9a848b2472a2" />
+<img width="703" height="493" alt="4  Folder Hierarchy 2" src="https://github.com/user-attachments/assets/286004a3-196b-44c7-aec9-2d3c213233b4" />
 
 
 | Action on Folder Names | Result |
