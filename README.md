@@ -406,6 +406,8 @@ The plugin identifies the object and the surface assigned to the polygon beneath
 
 The material is applied **when the mouse button is released**. A drag indicator does not mean the surface has already changed. Press **Esc** to cancel before confirming the drop.
 
+<img width="1879" height="1119" alt="Drag drop Material" src="https://github.com/user-attachments/assets/fd03f77d-c74e-4d22-b651-3bf506728e89" />
+
 ### Applying Through the Surface Editor
 
 1. Open the **Surface Editor**.
