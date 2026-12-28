@@ -160,7 +160,6 @@ The content type filter still applies. When **Favorites** is enabled, the grid i
 
 ### Selecting Multiple Folders
 
-<img width="703" height="493" alt="4  Multi Folder 2" src="https://github.com/user-attachments/assets/6e10ac73-8762-47ae-b7fb-7e8db6842447" />
 
 | Action on Folder Names | Result |
 | --- | --- |
@@ -168,12 +167,15 @@ The content type filter still applies. When **Favorites** is enabled, the grid i
 | **Ctrl + click** | Adds a folder to the selection or removes it from the selection. |
 | **Shift + click** | Selects a range of folders in the hierarchy's visible order. |
 
+<img width="703" height="493" alt="4  Multi Folder 2" src="https://github.com/user-attachments/assets/6e10ac73-8762-47ae-b7fb-7e8db6842447" />
+
 Do not confuse **Ctrl + click on a name**, which changes the selection, with **Ctrl + click on an arrow**, which expands or collapses a branch.
 
-<img width="703" height="493" alt="4  Folder Hierarchy 2" src="https://github.com/user-attachments/assets/286004a3-196b-44c7-aec9-2d3c213233b4" />
+
 
 Multiple folder selection allows you to browse content from several folders and move folders together. Folder naming and deletion commands operate on the active folder; they do not recursively delete every selected folder.
 
+<img width="703" height="493" alt="4  Folder Hierarchy 2" src="https://github.com/user-attachments/assets/286004a3-196b-44c7-aec9-2d3c213233b4" />
 
 ### Scrolling and Sidebar Width
 
@@ -185,12 +187,12 @@ To make the hierarchy wider, drag the divider on its right. The divider resizes 
 
 The **Search** field finds folders and assets throughout the library root, including items inside collapsed folders.
 
-<img width="703" height="493" alt="5  Search 2" src="https://github.com/user-attachments/assets/467ef649-c64f-42a8-a1e5-66a24fef11ce" />
-
 1. Enter a full name, prefix, suffix, or another part of a name.
 2. The plugin searches without distinguishing between uppercase and lowercase letters.
 3. When it finds a folder, it reveals the required path and selects the folder.
 4. When it finds an asset, it opens the containing folder and selects the thumbnail.
+
+<img width="703" height="493" alt="5  Search 2" src="https://github.com/user-attachments/assets/467ef649-c64f-42a8-a1e5-66a24fef11ce" />
 
 Exact matches take priority, followed by names beginning with the search text, and then names containing it elsewhere. If several matches exist, the status bar displays their count; navigation moves to the best match found. Search does not display a separate grid containing every matching result.
 
@@ -203,9 +205,6 @@ The first search in a large library may need to wait for the name index to finis
 ### Content Type
 
 
-<img width="703" height="493" alt="6  Filters, Sorting 2" src="https://github.com/user-attachments/assets/9263a0c5-5e23-4438-96ea-cbe5ae86dcfd" />
-
-
 | Option | Displayed Content |
 | --- | --- |
 | **Show all** | Objects, materials, and scenes. |
@@ -213,11 +212,11 @@ The first search in a large library may need to wait for the name index to finis
 | **Materials** | Material assets. |
 | **Scenes** | Scene assets. |
 
+<img width="703" height="493" alt="6  Filters, Sorting 2" src="https://github.com/user-attachments/assets/9263a0c5-5e23-4438-96ea-cbe5ae86dcfd" />
+
 The filter affects both the asset grid and the folder hierarchy. Recognized top-level categories such as **Objects**, **Materials**, and **Scenes** help organize the library by type. Folders with other names are considered according to the content found inside them.
 
 ### Sort
-
-<img width="703" height="493" alt="6  Filter Sort 2" src="https://github.com/user-attachments/assets/fd87ede3-674b-488c-ba84-3c931ee2090b" />
 
 | Option | Sorting Rule |
 | --- | --- |
@@ -230,14 +229,15 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 | **Random** | Random order. Refreshing the collection may shuffle it again. |
 | **Last used** | Recorded last-use time, most recent first. |
 
+<img width="703" height="493" alt="6  Filter Sort 2" src="https://github.com/user-attachments/assets/fd87ede3-674b-488c-ba84-3c931ee2090b" />
+
 **Largest first** measures file size, not the object's physical dimensions or polygon count. File creation dates may change when files are copied to another drive. Usage records belong to the library; they are not a global history of every action performed in Layout.
 
 ### Favorites
 
-<img width="703" height="493" alt="6  Filter Favorites  2" src="https://github.com/user-attachments/assets/1c4b494d-a47f-4c65-a6f7-38365354893f" />
-
-
 Click the star in the upper-right corner of a thumbnail to toggle its favorite status:
+
+<img width="703" height="493" alt="6  Filter Favorites  2" src="https://github.com/user-attachments/assets/1c4b494d-a47f-4c65-a6f7-38365354893f" />
 
 - **Gray:** the asset is not marked as a favorite.
 - **Red:** the asset is marked as a favorite.
@@ -250,14 +250,15 @@ Favorite status is saved in the library. Removing the star from an asset while *
 
 ### Thumbnail Sizes
 
-<img width="1481" height="864" alt="7  Thumbnails and Asset Selection" src="https://github.com/user-attachments/assets/11fcb53d-3ce0-4b97-b54d-eec51629607d" />
-
-
 | Option | Thumbnail Area |
 | --- | --- |
 | **Small** | 135 × 135 pixels |
 | **Medium** | 280 × 280 pixels |
 | **Large** | 560 × 560 pixels |
+
+
+<img width="945" height="629" alt="7  Thumbnails and Asset Selection  2" src="https://github.com/user-attachments/assets/7cc1ba15-d978-4dd1-be3f-7645b3044c15" />
+
 
 Images fit inside the thumbnail area while preserving their aspect ratio. Non-square images may leave unused space. Changing the display size does not change the object, material, or scene.
 
