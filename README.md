@@ -202,8 +202,8 @@ The first search in a large library may need to wait for the name index to finis
 
 ### Content Type
 
-<img width="703" height="493" alt="6  Filter Sort 2" src="https://github.com/user-attachments/assets/fd87ede3-674b-488c-ba84-3c931ee2090b" />
 
+<img width="703" height="493" alt="6  Filters, Sorting 2" src="https://github.com/user-attachments/assets/9263a0c5-5e23-4438-96ea-cbe5ae86dcfd" />
 
 
 | Option | Displayed Content |
@@ -217,9 +217,7 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 
 ### Sort
 
-<img width="703" height="493" alt="6  Filters, Sorting 2" src="https://github.com/user-attachments/assets/9263a0c5-5e23-4438-96ea-cbe5ae86dcfd" />
-
-
+<img width="703" height="493" alt="6  Filter Sort 2" src="https://github.com/user-attachments/assets/fd87ede3-674b-488c-ba84-3c931ee2090b" />
 
 | Option | Sorting Rule |
 | --- | --- |
