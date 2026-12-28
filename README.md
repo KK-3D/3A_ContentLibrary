@@ -202,7 +202,8 @@ The first search in a large library may need to wait for the name index to finis
 
 ### Content Type
 
-<img width="1481" height="864" alt="6  Filters, Sorting" src="https://github.com/user-attachments/assets/1a7bcd3f-33da-4f4e-af3d-c9fdd1680641" />
+<img width="703" height="493" alt="6  Filter Sort 2" src="https://github.com/user-attachments/assets/fd87ede3-674b-488c-ba84-3c931ee2090b" />
+
 
 
 | Option | Displayed Content |
@@ -216,7 +217,8 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 
 ### Sort
 
-<img width="1481" height="864" alt="6  Filter Sort" src="https://github.com/user-attachments/assets/5012a49b-918f-4608-99b0-59b7748f670f" />
+<img width="703" height="493" alt="6  Filters, Sorting 2" src="https://github.com/user-attachments/assets/9263a0c5-5e23-4438-96ea-cbe5ae86dcfd" />
+
 
 
 | Option | Sorting Rule |
@@ -234,7 +236,8 @@ The filter affects both the asset grid and the folder hierarchy. Recognized top-
 
 ### Favorites
 
-<img width="1481" height="864" alt="6  Filter Favorites " src="https://github.com/user-attachments/assets/dd1a005b-4afd-447d-a6b9-1a6902c110d5" />
+<img width="703" height="493" alt="6  Filter Favorites  2" src="https://github.com/user-attachments/assets/1c4b494d-a47f-4c65-a6f7-38365354893f" />
+
 
 Click the star in the upper-right corner of a thumbnail to toggle its favorite status:
 
