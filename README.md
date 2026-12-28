@@ -2,9 +2,6 @@
 
 **User Manual for LightWave Layout**
 
-<img width="1485" height="902" alt="Captura de ecrã 2026-12-26 195934" src="https://github.com/user-attachments/assets/5bc2ca34-1a5d-45a5-b546-5f37f71cb8cb" />
-
-
 **3A_Content Library** lets you save, organize, and reuse objects, materials, and scenes through a local asset library. Its interface combines a folder hierarchy, name-based search, thumbnails, favorites, and tools for placing content directly in the viewport.
 
 Command names in this manual match the English labels displayed in the plugin interface.
@@ -64,6 +61,8 @@ If no previously saved library location is available, the plugin attempts to use
 | Geometry snapping | **Snap to mesh** enabled |
 
 ## 2. Interface Overview
+
+<img width="1485" height="902" alt="Captura de ecrã 2026-12-26 195934" src="https://github.com/user-attachments/assets/5bc2ca34-1a5d-45a5-b546-5f37f71cb8cb" />
 
 | Area or Command | Purpose |
 | --- | --- |
