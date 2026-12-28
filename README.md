@@ -185,7 +185,7 @@ To make the hierarchy wider, drag the divider on its right. The divider resizes 
 
 The **Search** field finds folders and assets throughout the library root, including items inside collapsed folders.
 
-<img width="1481" height="864" alt="5  Search" src="https://github.com/user-attachments/assets/db9f2fd7-cee9-4810-92f2-9872ff6aa041" />
+<img width="703" height="493" alt="5  Search 2" src="https://github.com/user-attachments/assets/467ef649-c64f-42a8-a1e5-66a24fef11ce" />
 
 1. Enter a full name, prefix, suffix, or another part of a name.
 2. The plugin searches without distinguishing between uppercase and lowercase letters.
