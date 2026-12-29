@@ -39,6 +39,8 @@ The plugin is intended for **LightWave Layout on 64-bit Windows**. The compiled 
 3. Find the **3A_ContentLibrary** command and assign it to a menu or keyboard shortcut through Layout's configuration tools.
 4. Run the command to open the library window.
 
+When replacing an older installation, add the updated `.p` file through plugin management again so that the included instance handler is registered, then restart Layout.
+
 The `.p` file is the plugin you install. The source code package is supplied separately and is not required for normal use.
 
 ### First Use
@@ -137,7 +139,7 @@ Scene and material extraction does not automatically collect external dependenci
 
 The asset grid recognizes the library's asset formats. Copying a `.lwo`, `.lws`, or image file into a library folder does not automatically convert it into an asset. Use the appropriate **Save** command.
 
-Extracted `.lwo` files use short filenames. If a different file with the same name already exists, the plugin can add a suffix such as `-01` or `-02`. An identical file that has already been extracted may be reused.
+Extracted objects, scenes, and materials retain the asset name shown in the library, with the appropriate native extension (`.lwo`, `.lws`, `.slib`, or `.srf`). For example, `Living Room.3ascene` becomes `Living Room.lws`, and `Metal Material.3amat` becomes `Metal Material.slib` for a surface-library material. If a different file with the same name already exists, the plugin adds a short suffix such as `-01` or `-02`. An identical file that has already been extracted may be reused. Existing files referenced by older scenes are not renamed or deleted. Material application preserves the target surface identity; the filename rule does not rename polygon surface assignments.
 
 ## 4. Folder Hierarchy
 
@@ -332,6 +334,24 @@ A copy of the scene is saved together with the Content Directory available when 
 A preview representation is displayed during the drag. The object is loaded when the operation is confirmed. Press **Esc** before confirming to cancel.
 
 The destination must be a valid 3D viewport. UV and schematic views are not placement destinations.
+
+### Reusing an Object Already in the Scene
+
+The first placement loads a regular object from the library asset. If a corresponding object is already present, releasing the drag opens a simple **native LightWave context menu**:
+
+| Option | Result |
+| --- | --- |
+| **Instance** | Creates a linked instance referencing the matching scene object. |
+| **Duplicate** | Clones the matching object already in the scene and places the new copy at the drop point. |
+| **Cancel** | Cancels the placement. |
+
+There is no additional settings dialog. The source is selected automatically, prioritizing the recorded library asset identity, then the matching native file, then the object name. If several equally ranked matches exist, the first matching item in scene order is used. Nulls, Scene List folders, and instance carriers without their own mesh are excluded as geometry sources.
+
+**Instance** uses LightWave's item-instancing SDK through a handler included in the same plugin file. It does not require the `ObjInstancingEnable` command. A separate carrier item controls placement, rotation, and scale while referencing the source geometry. Keep both the source object and the Content Library plugin available when reopening or rendering the scene. Renderer support for LightWave item instances is required.
+
+The handler saves the source reference with the scene and processes LightWave item-ID changes. Removing the source removes the geometry supplied by the instance rather than substituting a different object. Instance placement uses the carrier's world transform, including its parent hierarchy.
+
+The drop point and drag adjustments are applied to the newly created item; the existing source is not moved. A selected Scene List folder continues to determine the new item's destination folder. The same menu is available for repeated objects added by double-click at the origin.
 
 ### Drag Representation Modes
 
