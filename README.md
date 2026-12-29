@@ -268,7 +268,7 @@ Images fit inside the thumbnail area while preserving their aspect ratio. Non-sq
 
 Click a thumbnail to select an asset. Use **Ctrl + click** to select separate items and **Shift + click** to select a range in the displayed order.
 
-Selection uses a blue `#307FFF` border. The hover border uses `#2FAEFF` and remains visible when the cursor is over an already selected asset.
+Selection uses a 1.5-pixel blue `#307FFF` border. Selected thumbnails also receive a blue `#307FFF` overlay with 70% transparency (30% opacity), inset 3 pixels from the selection border. The overlay applies to single and multiple selections, while the favorite star remains visible above it. The 3-pixel hover border uses `#2FAEFF` and remains visible when the cursor is over an already selected asset.
 
 Multiple selection is used for operations such as copying, moving, and removing several assets. Dragging into the viewport uses the asset from which the drag began; it does not place every selected thumbnail as a batch.
 
@@ -345,9 +345,13 @@ The first placement loads a regular object from the library asset. If a correspo
 | **Duplicate** | Clones the matching object already in the scene and places the new copy at the drop point. |
 | **Cancel** | Cancels the placement. |
 
+During a viewport drop, the object preview stays visible at the chosen position while this menu is open. It remains frozen while you choose **Instance**, **Duplicate**, or **Cancel**, then disappears when the operation completes or is cancelled.
+
 There is no additional settings dialog. The source is selected automatically, prioritizing the recorded library asset identity, then the matching native file, then the object name. If several equally ranked matches exist, the first matching item in scene order is used. Nulls, Scene List folders, and instance carriers without their own mesh are excluded as geometry sources.
 
 **Instance** uses LightWave's item-instancing SDK through a handler included in the same plugin file. It does not require the `ObjInstancingEnable` command. A separate carrier item controls placement, rotation, and scale while referencing the source geometry. Keep both the source object and the Content Library plugin available when reopening or rendering the scene. Renderer support for LightWave item instances is required.
+
+New instances use the asset name followed by `_inst`, for example `Sofa_002_inst`. They start in **Wireframe** display mode. You can change the instance carrier's display mode afterward through LightWave's item display controls; the instance follows that setting. This viewport setting does not replace the source geometry used for rendering.
 
 The handler saves the source reference with the scene and processes LightWave item-ID changes. Removing the source removes the geometry supplied by the instance rather than substituting a different object. Instance placement uses the carrier's world transform, including its parent hierarchy.
 
@@ -379,7 +383,9 @@ If no mesh contact is found, or **Snap to mesh** is disabled, the object is plac
 
 ### Rotating During a Drag
 
-Keep the left mouse button held, press **Shift**, and move the mouse horizontally. The object rotates in **Heading**. The status bar displays the rotation value.
+Keep the left mouse button held, press **Shift**, and move the mouse horizontally. The object rotates in **Heading**: moving right decreases the Heading adjustment, and moving left increases it. The status bar displays the rotation value.
+
+While holding **Shift**, also hold **Alt** to snap the Heading adjustment to **90-degree increments**. Continue moving horizontally to rotate in either direction. Release **Alt** while keeping **Shift** held to return to continuous rotation.
 
 When you release **Shift**, the cursor returns to the position where the adjustment began, allowing you to continue choosing the placement location.
 
@@ -598,7 +604,8 @@ The thumbnail cache does not eliminate the time LightWave needs to load geometry
 | Material asset | Double LMB | Applies the material to the surface selected in the Surface Editor. |
 | Object asset | Double MMB | Requests replacement of the object selected in Layout. |
 | Asset or folder | RMB | Opens the context menu. |
-| Object being dragged | Shift + horizontal mouse movement | Adjusts Heading. |
+| Object being dragged | Shift + horizontal mouse movement | Adjusts Heading: left increases it; right decreases it. |
+| Object being dragged | Shift + Alt + horizontal mouse movement | Adjusts Heading in 90-degree increments. |
 | Object being dragged | Ctrl + horizontal mouse movement | Adjusts uniform scale. |
 | Active drag | Esc | Cancels before confirmation. |
 | Focused asset grid | Delete | Requests deletion of selected assets. |
