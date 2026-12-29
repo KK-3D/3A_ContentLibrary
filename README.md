@@ -345,6 +345,8 @@ The first placement loads a regular object from the library asset. If a correspo
 | **Duplicate** | Clones the matching object already in the scene and places the new copy at the drop point. |
 | **Cancel** | Cancels the placement. |
 
+<img width="1492" height="814" alt="Drag Instance" src="https://github.com/user-attachments/assets/f6657f62-99ad-4823-ba98-fe695003acf2" />
+
 During a viewport drop, the object preview stays visible at the chosen position while this menu is open. It remains frozen while you choose **Instance**, **Duplicate**, or **Cancel**, then disappears when the operation completes or is cancelled.
 
 There is no additional settings dialog. The source is selected automatically, prioritizing the recorded library asset identity, then the matching native file, then the object name. If several equally ranked matches exist, the first matching item in scene order is used. Nulls, Scene List folders, and instance carriers without their own mesh are excluded as geometry sources.
